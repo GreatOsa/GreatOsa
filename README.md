@@ -1,38 +1,39 @@
-# Hey, I'm Great! 👋
+# 👋 Hi, I’m Great Agwaze
 
-**Front-End Developer | React Wizard | FlutterFlow Tinkerer**
-
-I'm a passionate developer focused on building clean, intuitive, and responsive web experiences. Whether it's with **React** or **FlutterFlow**, I love crafting products that feel good to use and look great doing it.
-
-Currently diving deeper into component-based design, API integrations, and pushing the boundaries of low-code tools.
+I’m a **frontend developer** with 3 years of experience building intuitive, high-performance web applications.  
+I specialize in **React, Flutterflow, and modern web tooling**, with a focus on clean design, scalability, and smooth user experience.
 
 ---
 
-## 🧰 Tech Toolbox
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/FlutterFlow-7E57C2?style=for-the-badge&logo=flutter&logoColor=white" />
-</p>
+### 🧠 About Me
+- 🎓 MSc & BSc in **Physics** (FUPRE)
+- 🧩 Skilled in **Firebase, Supabase, and RESTful APIs**
+- 🛠 Currently building intelligent and user-focused interfaces
+- 🌍 Passionate about blending creativity and logic in code
 
 ---
 
-## 🎯 Goals
+### 🧰 Tech Stack
+**Frontend:** React, JavaScript (ES6+), TypeScript, Tailwind, CSS Modules, HTML5  
+**Low-Code Tools:** Flutterflow, WordPress  
+**Backend & Cloud:** Firebase, Supabase, Node.js  
+**Version Control:** Git, GitHub  
 
-- Master advanced React patterns and custom hooks  
-- Build and launch my first SaaS MVP  
-- Collaborate with awesome devs around the world
 
 ---
 
-## 📫 Let's Connect
+### 🚀 Current Projects
+- 🌐 **WorldWise** — A smart travel log app built with React and Context API
+- 🧠 **AI Agents with Fetch.ai** — Exploring decentralized AI to solve real-world problems
 
-- Twitter: [@MooseGenius](https://x.com/MooseGenius)  
-- Email: [agwazegreat@gmail.com](mailto:agwazegreat@gmail.com)  
+---
 
-Let’s build something amazing together!
+### 📫 Let’s Connect
+
+- **LinkedIn:** [linkedin.com/in/greatosa](www.linkedin.com/in/greatosa)
+- **GitHub:** [github.com/GreatOsa](https://github.com/GreatOsa)
+
+---
+
+> _"Precision in thought, simplicity in design, and integrity in execution."_  
+> — Great Agwaze
