@@ -6,7 +6,7 @@ I specialize in **React, Flutterflow, and modern web tooling**, with a focus on 
 ---
 
 ### 🧠 About Me
-- 🎓 MSc & BSc in **Physics** (FUPRE)
+- 🎓 BSc in **Physics** (FUPRE)
 - 🧩 Skilled in **Firebase, Supabase, and RESTful APIs**
 - 🛠 Currently building intelligent and user-focused interfaces
 - 🌍 Passionate about blending creativity and logic in code
@@ -24,7 +24,6 @@ I specialize in **React, Flutterflow, and modern web tooling**, with a focus on 
 
 ### 🚀 Current Projects
 - 🌐 **WorldWise** — A smart travel log app built with React and Context API
-- 🧠 **AI Agents with Fetch.ai** — Exploring decentralized AI to solve real-world problems
 
 ---
 
