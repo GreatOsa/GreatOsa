@@ -1,38 +1,118 @@
-# 👋 Hi, I’m Great Agwaze
+# Hi there 👋, I'm Osayande
 
-I’m a **frontend developer** with 3 years of experience building intuitive, high-performance web applications.  
-I specialize in **React, Flutterflow, and modern web tooling**, with a focus on clean design, scalability, and smooth user experience.
+### Robotics Software Engineer | ROS 2 Developer | Autonomous Systems Enthusiast
 
----
+I am a Robotics Software Engineer with a background in Physics, passionate about building intelligent robotic systems. My work focuses on developing autonomous robots using **ROS 2**, simulation environments, motion planning, and AI-driven robotics solutions.
 
-### 🧠 About Me
-- 🎓 BSc in **Physics** (FUPRE)
-- 🧩 Skilled in **Firebase, Supabase, and RESTful APIs**
-- 🛠 Currently building intelligent and user-focused interfaces
-- 🌍 Passionate about blending creativity and logic in code
+Currently, I am expanding my expertise in **Motion Planning**, **Reinforcement Learning**, and **AI Automation** while building projects that bridge simulation with real-world robotic applications.
 
 ---
 
-### 🧰 Tech Stack
-**Frontend:** React, JavaScript (ES6+), TypeScript, Tailwind, CSS Modules, HTML5  
-**Low-Code Tools:** Flutterflow, WordPress  
-**Backend & Cloud:** Firebase, Supabase, Node.js  
-**Version Control:** Git, GitHub  
+## 🚀 About Me
 
+- 🤖 Robotics Software Engineer
+- 🐍 Python Developer
+- 🦾 ROS 2 Developer
+- 📍 Focused on Autonomous Mobile Robots
+- 🎯 Interested in Motion Planning, Reinforcement Learning, and Robot Intelligence
+- 🌱 Currently learning:
+  - Motion Planning (DWA, MPC, Pure Pursuit)
+  - Reinforcement Learning
+  - AI Automation
+  - Robot Navigation
+- 💡 Always open to collaborating on robotics and autonomous systems projects.
 
 ---
 
-### 🚀 Current Projects
-- 🌐 **WorldWise** — A smart travel log app built with React and Context API
+## 🛠 Tech Stack
+
+### Robotics
+- ROS 2
+- Gazebo
+- RViz
+- MoveIt 2
+- Nav2
+- URDF
+- Xacro
+- TF2
+
+### Programming
+- Python
+- Bash
+
+### Development
+- Linux (Ubuntu)
+- Git
+- GitHub
+- VS Code
+
+### Simulation
+- Gazebo
+- RViz
+- Robot Modeling
 
 ---
 
-### 📫 Let’s Connect
+## 📂 Featured Projects
+
+### 🐕 Unitree Go1 Robot
+Simulation of the Unitree Go1 quadruped robot using ROS 2 and Gazebo.
+
+**Highlights**
+- Robot Simulation
+- URDF/Xacro
+- RViz Visualization
+- ROS 2 Integration
+
+---
+
+### 🦾 6-DOF Robot Arm
+Simulation and motion planning for a robotic manipulator.
+
+**Highlights**
+- MoveIt 2
+- Motion Planning
+- Robot Kinematics
+- Pick-and-Place (In Progress)
+
+---
+
+### 🚗 Motion Planning Algorithms
+Implementations and comparisons of different motion planning algorithms.
+
+Current Topics:
+- A*
+- Dijkstra
+- DWA
+- Pure Pursuit
+- MPC (Learning)
+
+---
+
+## 📚 Currently Learning
+
+- Motion Planning
+- Reinforcement Learning
+- AI Automation
+- Robot Navigation
+- Autonomous Systems
+
+---
+
+## 🎯 Career Goals
+
+My goal is to build autonomous robotic systems capable of operating in real-world environments. I am actively seeking opportunities where I can contribute to robotics software development while continuing to grow in autonomous navigation, robot manipulation, and AI-powered robotics.
+
+---
+
+## 📫 Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/greatosa](www.linkedin.com/in/greatosa)
 - **GitHub:** [github.com/GreatOsa](https://github.com/GreatOsa)
+- **Email:** agwazegreat@gmail.com
+
 
 ---
 
-> _"Precision in thought, simplicity in design, and integrity in execution."_  
-> — Great Agwaze
+> *"Building robots that think, navigate, and interact intelligently with the world."*
+---
